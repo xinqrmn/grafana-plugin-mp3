@@ -28,7 +28,6 @@ const styles = {
     padding-top: 8px;
     border-top: 1px solid #444;
     z-index: 10;
-    background: #111;
   `,
   noFile: css`
     text-align: center;
